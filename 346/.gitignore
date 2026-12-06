@@ -1,16 +1,27 @@
-# Jupyter checkpoints
+# Jupyter и Python
 .ipynb_checkpoints/
-
-# Python
 __pycache__/
 *.py[cod]
 
-# ОС
+# Системные файлы
 .DS_Store
 Thumbs.db
 
-# Фото камеры — большой объём (~1.1 ГБ), в репозиторий не коммитим
-data/photos/
+# Полный фотоархив хранится локально. Публикуем подборку для защиты
+# и три размеченных фоновых кадра, которые показывает ноутбук.
+/data/photos/*
+!/data/photos/на_защиту/
+!/data/photos/первичный_просмотр/
+/data/photos/первичный_просмотр/*
+!/data/photos/первичный_просмотр/review/
+/data/photos/первичный_просмотр/review/*
+!/data/photos/первичный_просмотр/review/A21_marked.jpg
+!/data/photos/первичный_просмотр/review/A37_marked.jpg
+!/data/photos/первичный_просмотр/review/A62_marked.jpg
 
-# Рабочие заметки
-кадры_кандидаты.md
+# Черновые выгрузки и локальная копия методички из старой папки
+/example photos/
+/photos/
+/review/
+/(лабник 346) Квантовая микрофизика Элементарные частицы.pdf
+/кадры_кандидаты.md
